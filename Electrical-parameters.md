@@ -1,7 +1,7 @@
 |Project|Parameter|Remark| 
 |------------|--------------------|--------------------|
 |Input voltage range|Input voltage range|The power supply must not be reversed. It is recommended to connect a 15A fuse in series with the power supply, and the maximum voltage is 27V.|
-|Output channel|2 channels||
+|Output channel|2||
 |Rated output current|7A|The motor interface must not be short-circuited, it is recommended to connect a 10A fuse in series at the interface|
 |Instantaneous peak current| YES | Optional |
 |Opreating Voltage|50A||
