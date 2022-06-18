@@ -12,4 +12,4 @@
 ## Product back:
 ![](https://github.com/makerbase-mks/MKS-H2407ND/blob/main/image/Back.png)
 ## Size:
-![](https://github.com/makerbase-mks/MKS-H2407ND/blob/main/image/Size.png)
+![](https://github.com/makerbase-mks/MKS-H2407ND/blob/main/image/Size.jpg)
