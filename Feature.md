@@ -13,4 +13,5 @@
 ![](https://github.com/makerbase-mks/MKS-H2407ND/blob/main/image/Back.png)
 ## Size:
 ![](https://github.com/makerbase-mks/MKS-H2407ND/blob/main/image/Size.jpg)
-https://github.com/makerbase-mks/MKS-H2407ND/blob/main/image/Size.jpg
+
+The dimensions of the drive module are shown in the figure. The length and width are 5.5cm×5.5cm, and the height is 1.6cm. The diameter of the mounting hole is 3mm, and it is recommended to use M3 screws for fixing. When installing, please be careful not to short-circuit the components on the back. You can add insulating pads or use copper pillars to raise the circuit board.
